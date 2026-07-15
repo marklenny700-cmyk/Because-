@@ -1,0 +1,1 @@
+print("QuantumAI Analytics started")
